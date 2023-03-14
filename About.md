@@ -1,5 +1,5 @@
 # Project information
-![](https://ipfs.io/ipfs/bafybeihgs3sjjziitq3zxbtron3z45gjyh646ge63nixmne7cprsbzscru/image.png)
+[![ЕTEST](https://ipfs.io/ipfs/bafybeihgs3sjjziitq3zxbtron3z45gjyh646ge63nixmne7cprsbzscru/image.png)](https://rarible.com/token/0xc9154424b823b10579895ccbe442d41b9abd96ed:43813758668095813591708345777701835244645623454418470965760075281340521512962)
 
 Клиент-серверное приложение для обучающихся и преподавателей NEVIT
 
