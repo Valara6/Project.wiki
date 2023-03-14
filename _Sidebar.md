@@ -1,1 +1,1 @@
-![](https://ipfs.io/ipfs/bafybeidsn6tvikvgkervupa4gmww4s65cp2sl2nq7is246q2a6ij3gjrt4/image.png)
+[![NEVIT-BAR](https://ipfs.io/ipfs/bafybeidsn6tvikvgkervupa4gmww4s65cp2sl2nq7is246q2a6ij3gjrt4/image.png)](https://rarible.com/token/0xc9154424b823b10579895ccbe442d41b9abd96ed:43813758668095813591708345777701835244645623454418470965760075281340521512963)
