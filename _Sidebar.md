@@ -1,1 +1,1 @@
-![](https://github.com/Valara6/Project/blob/main/bar1.png)
+![](https://github.com/Valara6/Project/blob/main/bar2.png)
