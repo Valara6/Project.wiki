@@ -1,5 +1,5 @@
 # Информация о проекте
-![](https://github.com/Valara6/Project/blob/main/nevit.png)
+<div style="text-align:center"><img src="https://github.com/Valara6/Project/blob/main/nevit.png?raw=true"></div>
 
 Клиент-серверное приложение для обучающихся и преподавателей NEVIT
 
