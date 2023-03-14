@@ -8,8 +8,11 @@
 2. Клиент - приложение для пользователя, позволяющее подключиться к Серверу, пройти процедуры регистрации и авторизации, получить задание и отправить ответ на него, а также получить статистику по уже решенным заданиям.
 
 # Project merch
+Скоро в продаже:
 
-[Кружка](https://3d-player.ru/constructor/3dkonstruktor_pechati_na_kruzhkakh/maket?key=pwzSBSR1Qh4_UowcnjoH)
+- [Кружка](https://3d-player.ru/constructor/3dkonstruktor_pechati_na_kruzhkakh/maket?key=pwzSBSR1Qh4_UowcnjoH)
+- Блокнот
+- Наклейки
 
 # Main functions 
 * Регистрация/авторизация пользователя
