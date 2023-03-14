@@ -1,5 +1,5 @@
 # Project information
-![](https://github.com/Valara6/Project/blob/main/nevit.png)
+![](https://ipfs.io/ipfs/bafybeihgs3sjjziitq3zxbtron3z45gjyh646ge63nixmne7cprsbzscru/image.png)
 
 Клиент-серверное приложение для обучающихся и преподавателей NEVIT
 
