@@ -18,7 +18,7 @@
 - [Кружка](https://3d-player.ru/constructor/3dkonstruktor_pechati_na_kruzhkakh/maket?key=pwzSBSR1Qh4_UowcnjoH)
 - Блокнот
 - Наклейки
-# Project participants
+# Team
 - Денисов Валерий - руководитель проекта
 - Косимов Косимджон - программист
 - Лагутин Сергей - креативный директор и документовед
