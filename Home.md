@@ -4,7 +4,7 @@
 
 _С наилучшими пожеланиями, команда "Пакет"_
 
-Содержание wiki:
+Содержание:
 
 * [ About](https://github.com/Valara6/Project/wiki/About)
 * [ Documets](https://github.com/Valara6/Project/wiki/Documents)
