@@ -9,3 +9,5 @@
 [test](https://github.com/Valara6/Project/tree/test) - в этой ветке производится тестирование, после тестов файлы переходят в ветку release
 
 [release](https://github.com/Valara6/Project/tree/release) - в этой ветке находятся проверенные элементы
+
+![repository_struct](https://ipfs.io/ipfs/bafybeihhxmxbcxzahxxs67bsaytts75st2jkgvin66imcspmoeomah4vwm/image.png)
