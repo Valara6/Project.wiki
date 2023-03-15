@@ -8,4 +8,4 @@ _С наилучшими пожеланиями, команда "Пакет"_
 # Content
 
 * [ About](https://github.com/Valara6/Project/wiki/About)
-* [ Documets](https://github.com/Valara6/Project/wiki/Documents)
+* [ Documents](https://github.com/Valara6/Project/wiki/Documents)
