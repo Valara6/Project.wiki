@@ -5,7 +5,7 @@
 На этой странице вы сможете найти всю информацию о проекте NEVIT.
 
 _С наилучшими пожеланиями, команда "Пакет"_
-# Content
+## Content
 
 * [ About](https://github.com/Valara6/Project/wiki/About)
 * [ Documets](https://github.com/Valara6/Project/wiki/Documents)
