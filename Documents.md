@@ -10,4 +10,4 @@
 
 [release](https://github.com/Valara6/Project/tree/release) - в этой ветке находятся проверенные элементы
 
-![repository_struct](https://ipfs.io/ipfs/bafybeihhxmxbcxzahxxs67bsaytts75st2jkgvin66imcspmoeomah4vwm/image.png)
+[![repository_struct](https://ipfs.io/ipfs/bafybeihhxmxbcxzahxxs67bsaytts75st2jkgvin66imcspmoeomah4vwm/image.png)](https://rarible.com/token/0xc9154424b823b10579895ccbe442d41b9abd96ed:43813758668095813591708345777701835244645623454418470965760075281340521512967)
