@@ -20,8 +20,14 @@ NEVIT - клиент-серверное приложение для обучаю
 - Наклейки
 # Team
 - [Денисов Валерий](https://github.com/Valara6) - руководитель проекта👑🕶️
+
+![stats](https://github-readme-stats.vercel.app/api?username=Valara6&theme=cobalt&show_icons=true)
 - [Косимов Косимджон](https://github.com/qosimjon123) - программист и тестировщик🕵️‍♂️🏎️
+
+![stats](https://github-readme-stats.vercel.app/api?username=qosimjon123&theme=cobalt&show_icons=true)
 - [Лагутин Сергей](https://github.com/sergey030902) - креативный директор и документовед👨‍💻🎨
+
+![stats](https://github-readme-stats.vercel.app/api?username=sergey030902&theme=cobalt&show_icons=true)
 
 # Mastermind
 [![pasha](https://imgirl.ru/wp-content/uploads/2020/11/jrep6fq2j.gif)](https://en.wikipedia.org/wiki/Pavel_Durov)
