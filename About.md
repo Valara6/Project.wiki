@@ -24,5 +24,4 @@ NEVIT - клиент-серверное приложение для обучаю
 - [Лагутин Сергей](https://github.com/sergey030902) - креативный директор и документовед👨‍💻🎨
 
 # God
-![pasha](https://imgirl.ru/wp-content/uploads/2020/11/jrep6fq2j.gif)
-(https://en.wikipedia.org/wiki/Pavel_Durov)
+[![pasha](https://imgirl.ru/wp-content/uploads/2020/11/jrep6fq2j.gif)](https://en.wikipedia.org/wiki/Pavel_Durov)
