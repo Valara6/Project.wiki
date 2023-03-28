@@ -23,5 +23,5 @@ NEVIT - клиент-серверное приложение для обучаю
 - [Косимов Косимджон](https://github.com/qosimjon123) - программист и тестировщик🕵️‍♂️🏎️
 - [Лагутин Сергей](https://github.com/sergey030902) - креативный директор и документовед👨‍💻🎨
 
-# Owner
+# Pasha
 ![pasha](https://imgirl.ru/wp-content/uploads/2020/11/jrep6fq2j.gif)
