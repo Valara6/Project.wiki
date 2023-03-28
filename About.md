@@ -24,4 +24,4 @@ NEVIT - клиент-серверное приложение для обучаю
 - [Лагутин Сергей](https://github.com/sergey030902) - креативный директор и документовед👨‍💻🎨
 
 # Cats
-![cat](https://cataas.com/cat/gif)
+![cat](https://cataas.com/cat/gif?98889.5)
