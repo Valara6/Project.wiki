@@ -25,3 +25,4 @@ NEVIT - клиент-серверное приложение для обучаю
 
 # God
 ![pasha](https://imgirl.ru/wp-content/uploads/2020/11/jrep6fq2j.gif)
+(https://en.wikipedia.org/wiki/Pavel_Durov)
