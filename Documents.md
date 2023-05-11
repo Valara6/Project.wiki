@@ -4,6 +4,11 @@
 
 
 # Class Diagram
+Диаграмма для клиента
+![ClassDiagram_Client](https://github.com/Valara6/Project/assets/113579791/4c6c823f-b525-4710-aa28-279e65fe53fe)
+Диаграмма для сервера
+![ClassDiagramm_Server](https://github.com/Valara6/Project/assets/113579791/92896c70-a456-4cf6-b137-a20d4acdc0c8)
+
 # Repository struct
 
 Репозиторий состоит из трех веток:
